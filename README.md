@@ -20,7 +20,7 @@ Si tienes dudas, problemas técnicos o sugerencias, puedes contactarnos a travé
 
 ## Información sobre la app
 
-JJJubi es una aplicación diseñada para acompañar a los usuarios en su etapa de jubilación, ofreciendo herramientas útiles y contenido adaptado.
+JJJubi es una aplicación diseñada para acompañar a los usuarios en su etapa de jubilación, ofreciendo herramientas útiles y contenido adaptado. 
 
 
 
