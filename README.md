@@ -12,7 +12,7 @@ Si tienes dudas, problemas técnicos o sugerencias, puedes contactarnos a travé
 
 
 
-- **Correo electrónico:** soporte@tudominio.com
+- **Correo electrónico:** raquel_alvarez_1@hotmail.com
 
 - **Próximamente:** sección de preguntas frecuentes (FAQ)
 
